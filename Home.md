@@ -14,5 +14,5 @@ The project is a recipe creation and sharing app that focuses around an intuitiv
 - [[Recipe Cards|Recipe Cards]]
 - [[Cookbooks|Cookbooks]]
 - [[Homepage|Homepage]]
-- [User Profile]()
-- [Database]()
+- [[User Profiles|User Profiles]]
+- [[Database|Database]]
