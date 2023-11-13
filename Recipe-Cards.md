@@ -1,0 +1,2 @@
+# What is a Recipe Card
+Recipe cards are the unique system project-comida is using in order to simplify the recipe-creation process. We achieve this by ensuring that users have to type as little as possible when creating a recipe. Instead, options are chosen via contextual button options and lists.
